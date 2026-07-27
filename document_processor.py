@@ -12,7 +12,7 @@ def load_and_chunk_documents(data_dir="data", chunk_size=500):
         return chunks
         
     for filename in os.listdir(data_dir):
-        if not filename.endswith(".txt"):
+        if not (filename.endswith(".txt") or filename.endswith(".md")):
             continue
             
         filepath = os.path.join(data_dir, filename)
