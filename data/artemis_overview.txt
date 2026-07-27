@@ -1,0 +1,7 @@
+Project Artemis is a human spaceflight program led by the United States. Its primary goal is to return humans to the Moon, specifically the lunar south pole region, and to establish a sustainable human presence there. This presence will serve as a stepping stone for future crewed missions to Mars.
+
+The program was formally established in 2017, although many of its components, such as the Orion spacecraft and the Space Launch System (SLS), had been in development for years prior. Artemis I, the first uncrewed flight test of the SLS and Orion, successfully launched on November 16, 2022. It traveled beyond the Moon and returned to Earth, proving the viability of the launch system and spacecraft.
+
+Artemis II is planned to be the first crewed mission of the program. It will take a crew of four astronauts on a lunar flyby trajectory, similar to Apollo 8, without landing on the surface. Artemis III is the mission slated to land the first humans on the Moon since Apollo 17 in 1972. It aims to land near the lunar south pole, a region believed to hold significant amounts of water ice in permanently shadowed craters.
+
+International cooperation is a cornerstone of Project Artemis. The Artemis Accords, drafted by NASA and the U.S. Department of State, establish a framework for cooperation in the civil exploration and peaceful use of the Moon, Mars, and other astronomical objects. Many nations have signed these accords, contributing to various aspects of the program, such as the Lunar Gateway and robotic landers.

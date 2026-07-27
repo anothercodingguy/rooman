@@ -1,0 +1,7 @@
+For the Artemis missions to the lunar surface, NASA requires a new generation of spacesuits, officially known as the Exploration Extravehicular Mobility Unit (xEMU). However, NASA later decided to procure these suits as a service from commercial partners rather than building them entirely in-house. 
+
+In 2022, NASA selected Axiom Space to develop and provide the spacesuits for the Artemis III lunar landing mission. The Axiom Extravehicular Mobility Unit (AxEMU) is designed to be highly flexible and accommodating to a wider range of body sizes compared to the Apollo-era suits. It is specifically designed to fit at least the 5th percentile female to the 95th percentile male.
+
+The AxEMU features a rear-entry design, where the astronaut climbs into the suit through a hatch in the back, which is then sealed by the life support system backpack. This design minimizes joint issues and makes donning and doffing the suit easier. The suit incorporates advanced dust mitigation technologies to protect against the abrasive lunar regolith, a major challenge encountered during the Apollo missions.
+
+While the exterior of the suit is traditionally white to reflect heat, the prototype unveiled by Axiom Space featured a dark cover layer with orange accents designed by costume designer Esther Marquis (from the show For All Mankind). This cover layer was primarily to conceal the proprietary design details of the actual suit underneath. The final flight suits worn on the Moon will have a white outer layer for thermal management.

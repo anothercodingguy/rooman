@@ -1,0 +1,7 @@
+The Lunar Gateway, or simply Gateway, is a planned small space station in lunar orbit intended to serve as a solar-powered communication hub, science laboratory, short-term habitation module, and holding area for rovers and other robots. It is a critical component of NASA's Artemis program.
+
+Unlike the International Space Station (ISS), which orbits Earth, the Gateway will be placed in a highly elliptical near-rectilinear halo orbit (NRHO) around the Moon. This specific orbit offers continuous line-of-sight communication with Earth and provides access to the lunar south pole, making it an ideal staging point for lunar surface missions and deep space exploration.
+
+The Gateway will not be continuously occupied like the ISS. Instead, it is designed to be highly autonomous and will host crews for only a few weeks at a time during Artemis missions. The initial configuration of the Gateway consists of two main elements: the Power and Propulsion Element (PPE) and the Habitation and Logistics Outpost (HALO).
+
+The PPE is being built by Maxar Technologies and will provide the station with power, high-rate communications, and solar electric propulsion. The HALO module, being developed by Northrop Grumman, will serve as the initial crew cabin and command center. Several international partners are contributing significantly to the Gateway. The European Space Agency (ESA) is providing the International Habitat (I-Hab) and the ESPRIT refuelling module. The Canadian Space Agency (CSA) is providing Canadarm3, a highly advanced robotic system.
